@@ -24,7 +24,7 @@ The project covers three layers of actuarial practice:
 
 ## Live Demo
 
-> **[→ Launch on Streamlit Community Cloud](https://flynn-auto-insurance-rating-engine.streamlit.app/)**
+> **[→ Launch on Streamlit Community Cloud](https://clearrate-rating-engine.streamlit.app/)**
 
 ---
 
